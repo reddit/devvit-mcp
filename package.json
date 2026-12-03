@@ -47,7 +47,7 @@
     "remark-gfm": "4.0.1",
     "remark-html": "16.0.1",
     "sqlite-vec": "0.1.7-alpha.2",
-    "tar": "^7.5.11",
+    "tar": "^8.0.2",
     "turndown": "7.2.0",
     "unified": "11.0.5",
     "zod": "3.25.20",
